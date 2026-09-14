@@ -1,58 +1,172 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — PrintSight</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 16px;
-      line-height: 1.7;
-      color: #1a1a1a;
-      background: #fff;
-      padding: 48px 24px 80px;
-    }
-    .wrap { max-width: 680px; margin: 0 auto; }
-    h1 { font-size: 28px; font-weight: 700; margin: 0 0 4px; }
-    .meta { font-size: 13px; color: #888; margin: 0 0 40px; }
-    h2 { font-size: 18px; font-weight: 600; margin: 36px 0 8px; }
-    p { margin: 0 0 16px; }
-    a { color: #28a866; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacybeleid — 3D PrintSight</title>
+<style>
+  :root{color-scheme:light dark}
+  body{max-width:760px;margin:0 auto;padding:40px 22px 80px;
+       font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;color:#1a1d22;background:#fff}
+  @media (prefers-color-scheme:dark){body{color:#e7ecf2;background:#0e1116}a{color:#5fe39b}}
+  h1{font-size:28px;margin:0 0 4px} h2{font-size:20px;margin:34px 0 8px}
+  .meta{color:#888;font-size:14px;margin-bottom:8px}
+  .lang{border-top:2px solid #3ddc84;margin-top:48px;padding-top:8px}
+  ul{padding-left:20px} li{margin:4px 0}
+  code{background:rgba(127,127,127,.15);padding:1px 5px;border-radius:4px;font-size:14px}
+  a{color:#1a7f4b}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <h1>Privacy Policy</h1>
-    <p class="meta">PrintSight · Last updated: September 2026</p>
 
-    <p>PrintSight is a 3D printer monitoring app for the Elegoo Carbon 2. This policy explains what data the app collects and how it is used.</p>
+<!-- ===================== NEDERLANDS ===================== -->
+<h1>Privacybeleid — 3D PrintSight</h1>
+<p class="meta">Laatst bijgewerkt: 14 september 2026</p>
 
-    <h2>Data we collect</h2>
-    <p>PrintSight does <strong>not</strong> collect, store or transmit any personal data to external servers. The app communicates exclusively with your Elegoo Carbon 2 printer over your local network (LAN).</p>
+<p>Dit privacybeleid beschrijft hoe de app <strong>3D PrintSight</strong> (pakketnaam
+<code>com.mirage.printsight</code>) met je gegevens omgaat. 3D PrintSight is een
+onafhankelijke, niet-officiële app om Elegoo Centauri Carbon 2-printers te volgen en heeft
+geen relatie met Elegoo.</p>
 
-    <h2>Local network access</h2>
-    <p>The app connects to your printer via your local Wi-Fi network to retrieve print status, temperature readings and camera images. This data is displayed in the app and never sent outside your home network.</p>
+<h2>Communicatie met je printers</h2>
+<p>De app communiceert met je printers uitsluitend via je <strong>eigen lokale netwerk</strong>
+(LAN Only-modus op de printer). Printerstatus, camerabeeld en bediening gaan rechtstreeks
+tussen je toestel en de printer — <strong>niet</strong> via een cloud, een account of de
+servers van Elegoo of de ontwikkelaar. Er is geen account en geen inlog nodig.</p>
 
-    <h2>Push notifications</h2>
-    <p>The app uses Firebase Cloud Messaging (FCM) to deliver push notifications (e.g. print finished). FCM is a Google service. A device token is sent to Google's servers for this purpose. No personal information is included. See <a href="https://firebase.google.com/support/privacy" target="_blank">Google's privacy policy</a> for details.</p>
+<h2>Gegevens die lokaal op je toestel blijven</h2>
+<ul>
+  <li>Printerconfiguratie (naam, IP-adres, poort, meldingsinstellingen).</li>
+  <li><strong>Toegangscodes</strong> worden versleuteld opgeslagen (AES-256 via de Android
+      Keystore) en verlaten je toestel nooit onversleuteld.</li>
+  <li>Automatische lokale back-ups en eventuele wachtwoord-beveiligde export/import-bestanden.</li>
+</ul>
+<p>Deze gegevens worden niet naar ons of naar derden verstuurd.</p>
 
-    <h2>Camera</h2>
-    <p>The app displays a live camera stream from your printer. This stream comes directly from the printer on your local network and is not recorded, stored or transmitted externally.</p>
+<h2>Gegevens die wél worden verzameld</h2>
+<p><strong>1. Automatische, anonieme diagnostiek (Firebase).</strong> Om de app stabiel te
+houden en fouten op te lossen verzamelen we via Google Firebase:</p>
+<ul>
+  <li>Basale gebruiksstatistieken (Firebase Analytics);</li>
+  <li>Crashrapporten (Firebase Crashlytics);</li>
+  <li>Prestatiegegevens (Firebase Performance Monitoring);</li>
+  <li>Technische kenmerken zoals app-versie, Android-versie, toestelmodel en een
+      app-installatie-identificatie.</li>
+</ul>
+<p>Deze automatische diagnostiek bevat <strong>nooit</strong> printernamen, IP-adressen,
+toegangscodes of bestandsnamen.</p>
 
-    <h2>Third-party services</h2>
-    <p>The app uses Firebase Cloud Messaging (Google). No other third-party analytics or advertising services are used.</p>
+<p><strong>2. Feedback die je zelf verstuurt (optioneel).</strong> Als je binnen de app
+feedback verstuurt, slaan we op wat je typt. Alléén wanneer je dat zelf aanvinkt, voegen we
+een samenvatting van je printers toe (naam, IP-adres, poort en meldingstoggles) plus je
+app-versie en toestelmodel. <strong>Toegangscodes worden hierbij nooit meegestuurd.</strong>
+Feedback is volledig vrijwillig.</p>
 
-    <h2>Children's privacy</h2>
-    <p>PrintSight is not directed at children under 13. We do not knowingly collect data from children.</p>
+<p><strong>3. Aankopen.</strong> De eenmalige "Pro"-ontgrendeling loopt via Google Play
+Billing. De betaling wordt door Google Play afgehandeld; wij ontvangen of bewaren geen
+betaalgegevens.</p>
 
-    <h2>Changes to this policy</h2>
-    <p>We may update this policy from time to time. Changes will be posted on this page with an updated date.</p>
+<h2>Derden</h2>
+<p>We gebruiken <strong>Google Firebase</strong> (Analytics, Crashlytics, Performance,
+Firestore) als verwerker voor bovenstaande diagnostiek en feedback, en <strong>Google Play
+Billing</strong> voor aankopen. Op deze diensten is het privacybeleid van Google van
+toepassing: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
+We verkopen je gegevens niet en delen ze niet met derden voor advertenties.</p>
 
-    <h2>Contact</h2>
-    <p>Questions about this policy? Contact us at <a href="mailto:printsight@mirdesign.nl">printsight@mirdesign.nl</a>.</p>
-  </div>
+<h2>Beveiliging en bewaren</h2>
+<p>Alle gegevens die het toestel verlaten, gaan via een versleutelde verbinding (HTTPS).
+Diagnostische gegevens worden bewaard conform de standaardbewaartermijnen van Firebase;
+feedback bewaren we zolang dat nodig is om je bericht af te handelen.</p>
+
+<h2>Je rechten</h2>
+<p>Je kunt verzoeken om inzage in of verwijdering van gegevens die je via feedback hebt
+gestuurd. Stuur daarvoor een e-mail naar het onderstaande adres. Het verwijderen van de app
+stopt alle verdere verzameling van diagnostiek.</p>
+
+<h2>Kinderen</h2>
+<p>De app is niet gericht op kinderen en verzamelt niet bewust gegevens van kinderen.</p>
+
+<h2>Wijzigingen</h2>
+<p>We kunnen dit privacybeleid bijwerken. Wijzigingen worden op deze pagina gepubliceerd met
+een nieuwe datum bovenaan.</p>
+
+<h2>Contact</h2>
+<p>Vragen over privacy? Mail naar <a href="mailto:mirdesign.support@gmail.com">mirdesign.support@gmail.com</a>.</p>
+
+
+<!-- ===================== ENGLISH ===================== -->
+<div class="lang" lang="en">
+<h1>Privacy Policy — 3D PrintSight</h1>
+<p class="meta">Last updated: 14 September 2026</p>
+
+<p>This privacy policy explains how the <strong>3D PrintSight</strong> app (package
+<code>com.mirage.printsight</code>) handles your data. 3D PrintSight is an independent,
+unofficial app for monitoring Elegoo Centauri Carbon 2 printers and has no affiliation with
+Elegoo.</p>
+
+<h2>Communication with your printers</h2>
+<p>The app communicates with your printers solely over your <strong>own local network</strong>
+(LAN Only mode on the printer). Printer status, camera view and controls travel directly
+between your device and the printer — <strong>not</strong> through any cloud, account, or the
+servers of Elegoo or the developer. No account or sign-in is required.</p>
+
+<h2>Data that stays on your device</h2>
+<ul>
+  <li>Printer configuration (name, IP address, port, notification settings).</li>
+  <li><strong>Access codes</strong> are stored encrypted (AES-256 via the Android Keystore)
+      and never leave your device unencrypted.</li>
+  <li>Automatic local backups and any password-protected export/import files.</li>
+</ul>
+<p>This data is not sent to us or to any third party.</p>
+
+<h2>Data that is collected</h2>
+<p><strong>1. Automatic, anonymous diagnostics (Firebase).</strong> To keep the app stable
+and fix bugs, we collect through Google Firebase:</p>
+<ul>
+  <li>Basic usage statistics (Firebase Analytics);</li>
+  <li>Crash reports (Firebase Crashlytics);</li>
+  <li>Performance data (Firebase Performance Monitoring);</li>
+  <li>Technical attributes such as app version, Android version, device model and an app
+      installation identifier.</li>
+</ul>
+<p>This automatic diagnostics data <strong>never</strong> includes printer names, IP
+addresses, access codes or file names.</p>
+
+<p><strong>2. Feedback you submit (optional).</strong> If you send feedback from within the
+app, we store what you type. Only if you tick the box yourself, we add a summary of your
+printers (name, IP address, port and notification toggles) plus your app version and device
+model. <strong>Access codes are never included.</strong> Feedback is entirely voluntary.</p>
+
+<p><strong>3. Purchases.</strong> The one-time "Pro" unlock is handled through Google Play
+Billing. Payment is processed by Google Play; we do not receive or store any payment
+details.</p>
+
+<h2>Third parties</h2>
+<p>We use <strong>Google Firebase</strong> (Analytics, Crashlytics, Performance, Firestore)
+as a processor for the diagnostics and feedback above, and <strong>Google Play Billing</strong>
+for purchases. Google's privacy policy applies to these services:
+<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. We do not sell
+your data and do not share it with third parties for advertising.</p>
+
+<h2>Security and retention</h2>
+<p>All data leaving the device is sent over an encrypted connection (HTTPS). Diagnostic data
+is retained according to Firebase's default retention periods; feedback is kept as long as
+needed to handle your message.</p>
+
+<h2>Your rights</h2>
+<p>You may request access to, or deletion of, data you submitted via feedback. Email the
+address below. Uninstalling the app stops all further diagnostics collection.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and does not knowingly collect data from children.</p>
+
+<h2>Changes</h2>
+<p>We may update this privacy policy. Changes are posted on this page with a new date at the
+top.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions? Email <a href="mailto:mirdesign.support@gmail.com">mirdesign.support@gmail.com</a>.</p>
+</div>
+
 </body>
 </html>
